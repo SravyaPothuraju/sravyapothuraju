@@ -54,7 +54,7 @@ export const AboutSection = () => {
             >
               <div className="space-y-6 text-muted-foreground">
                 <p className="text-lg">
-                  I'm a Cloud & DevOps Engineer with <span className="text-primary font-medium">5+ years</span> of 
+                  I'm a Cloud & DevOps Engineer with <span className="text-primary font-medium">3+ years</span> of 
                   experience in designing, implementing, and maintaining cloud infrastructure at scale.
                 </p>
                 <p>

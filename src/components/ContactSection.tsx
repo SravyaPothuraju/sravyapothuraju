@@ -6,30 +6,32 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
+import { sendContactEmail } from "../contact";
+
 
 const contactInfo = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'john.doe@example.com',
-    href: 'mailto:john.doe@example.com',
+    value: 'sravyapothuraju1528@gmail.com',
+    href: 'mailto:sravyapothuraju1528@gmail.com',
   },
   {
     icon: Linkedin,
     label: 'LinkedIn',
-    value: '/in/johndoe',
-    href: 'https://linkedin.com/in/johndoe',
+    value: '/in/sravyapothuraju',
+    href: 'https://www.linkedin.com/in/sravya-pothuraju/',
   },
   {
     icon: Github,
     label: 'GitHub',
-    value: '@johndoe',
-    href: 'https://github.com/johndoe',
+    value: '@sravyapothuraju',
+    href: 'https://github.com/SravyaPothuraju',
   },
   {
     icon: MapPin,
     label: 'Location',
-    value: 'San Francisco, CA',
+    value: 'Overland Park, KS',
     href: null,
   },
 ];
@@ -44,22 +46,37 @@ export const ContactSection = () => {
     email: '',
     message: '',
   });
+const handleSubmit = async (e) => {
+  e.preventDefault();
+  setIsSubmitting(true);
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setIsSubmitting(true);
+  const result = await sendContactEmail(formData);
+
+  if (result.success) {
+    alert("Thank you for reaching out. I'll get back to you soon.!");
+    setFormData({ name: "", email: "", message: "" });
+  } else {
+    alert("Failed to send message. Try again.");
+  }
+
+  setIsSubmitting(false);
+};
+
+  // const handleSubmit = async (e: React.FormEvent) => {
+  //   e.preventDefault();
+  //   setIsSubmitting(true);
     
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 1000));
+  //   // Simulate form submission
+  //   await new Promise(resolve => setTimeout(resolve, 1000));
     
-    toast({
-      title: "Message sent!",
-      description: "Thank you for reaching out. I'll get back to you soon.",
-    });
+  //   toast({
+  //     title: "Message sent!",
+  //     description: "Thank you for reaching out. I'll get back to you soon.",
+  //   });
     
-    setFormData({ name: '', email: '', message: '' });
-    setIsSubmitting(false);
-  };
+  //   setFormData({ name: '', email: '', message: '' });
+  //   setIsSubmitting(false);
+  // };
 
   return (
     <section id="contact" className="py-24">
@@ -110,19 +127,37 @@ export const ContactSection = () => {
                 ))}
               </div>
 
-              <div className="card-glass p-6">
+              {/* <div className="card-glass p-6">
                 <h4 className="font-semibold mb-2">Download Resume</h4>
                 <p className="text-sm text-muted-foreground mb-4">
-                  Get a PDF copy of my complete resume with detailed work history and achievements.
+                  Get a PDF copy of my complete resume with detailed work history.
                 </p>
                 <Button className="gap-2 w-full sm:w-auto">
                   <FileDown size={18} />
                   Download Resume (PDF)
                 </Button>
-              </div>
+              </div> */}
+              <div className="card-glass p-6">
+  <h4 className="font-semibold mb-2">Download Resume</h4>
+  <p className="text-sm text-muted-foreground mb-4">
+    Get a PDF copy of my complete resume with detailed work history.
+  </p>
+
+  <a
+    href="/resume/Sravya_Pothuraju_Cloud_DevOps_Engineer_Resume.pdf"
+    download
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <Button className="gap-2 w-full sm:w-auto">
+      <FileDown size={18} />
+      Download Resume (PDF)
+    </Button>
+  </a>
+</div>
             </motion.div>
 
-            {/* Contact Form */}
+            {/* Contact Form
             <motion.div
               initial={{ opacity: 0, x: 20 }}
               animate={isInView ? { opacity: 1, x: 0 } : {}}
@@ -166,7 +201,7 @@ export const ContactSection = () => {
                   </Button>
                 </form>
               </div>
-            </motion.div>
+            </motion.div> */}
           </div>
         </div>
       </div>

@@ -11,7 +11,7 @@ export const Footer = () => {
             <div className="flex items-center gap-2 text-muted-foreground">
               <span>Built with</span>
               <Heart className="w-4 h-4 text-primary fill-primary" />
-              <span>by John Doe</span>
+              <span>by Sravya Pothuraju</span>
             </div>
 
             <div className="flex items-center gap-4">
@@ -32,7 +32,7 @@ export const Footer = () => {
                 <Linkedin size={20} />
               </a>
               <a
-                href="mailto:john.doe@example.com"
+                href="mailto:sravyapothuraju1528@gmail.com"
                 className="p-2 text-muted-foreground hover:text-primary transition-colors"
               >
                 <Mail size={20} />

@@ -6,52 +6,50 @@ import { Button } from '@/components/ui/button';
 
 const projects = [
   {
-    title: 'Kubernetes Multi-Cluster Manager',
-    description: 'A CLI tool for managing multiple Kubernetes clusters with unified authentication, context switching, and resource deployment across environments.',
-    techStack: ['Go', 'Kubernetes', 'gRPC', 'Redis'],
-    achievements: ['Reduced cluster switching time by 80%', 'Used by 500+ developers'],
-    github: 'https://github.com',
-    demo: null,
+    title: 'Three-tier application deployment on AWS ',
+    description: 'Deployed a production-style three-tier MERN architecture on AWS with multi-AZ high availability, private networking, and secure ALB-based traffic management.',
+    techStack: ['VPC', 'Subnets', 'NAT', 'IGW', 'Route tables', 'security groups', 'ALB', 'EC2'],
+    achievements: [ "Reduced external attack surface by 100% by eliminating public EC2 IPs and SSH access",
+          "Improved availability by 99.9% through multi-AZ deployment and ALB health checks",
+          "Designed 6-subnet VPC architecture for complete network isolation"],
+    github: 'https://github.com/SravyaPothuraju/Three-tier-book-app'
   },
   {
     title: 'Automated Infrastructure Pipeline',
     description: 'Complete CI/CD pipeline for infrastructure provisioning using GitOps principles. Includes automated testing, security scanning, and drift detection.',
     techStack: ['Terraform', 'GitHub Actions', 'AWS', 'OPA'],
-    achievements: ['Zero-downtime deployments', 'Reduced provisioning time by 60%'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    achievements: ['Zero-downtime deployments', 'Reduced provisioning time by 60%']
   },
   {
     title: 'Cloud Cost Optimizer',
     description: 'ML-powered tool that analyzes cloud resource usage patterns and provides automated recommendations for cost optimization and right-sizing.',
     techStack: ['Python', 'AWS', 'TensorFlow', 'Grafana'],
-    achievements: ['35% average cost reduction', 'Saved $2M+ annually for clients'],
-    github: 'https://github.com',
-    demo: null,
+    achievements: ['35% average cost reduction', 'Saved $2M+ annually for clients']
   },
   {
     title: 'Container Security Scanner',
     description: 'Real-time container image vulnerability scanner integrated with CI/CD pipelines. Provides detailed reports and automated remediation suggestions.',
     techStack: ['Python', 'Docker', 'Trivy', 'PostgreSQL'],
-    achievements: ['Scans 10K+ images daily', 'Integrated with 50+ pipelines'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    achievements: ['Scans 10K+ images daily', 'Integrated with 50+ pipelines']
+   
   },
   {
-    title: 'Microservices Monitoring Stack',
-    description: 'Custom observability platform built on Prometheus and Grafana with custom exporters, alerting rules, and automated incident response.',
-    techStack: ['Prometheus', 'Grafana', 'Go', 'Kubernetes'],
-    achievements: ['99.99% uptime achieved', 'MTTR reduced by 70%'],
-    github: 'https://github.com',
-    demo: null,
+    title: 'Serverless application deployment on AWS',
+    description: 'Deployed a fully serverless student management application on AWS using Lambda, API Gateway, DynamoDB, S3, and CloudFront, implementing an event-driven, scalable, and highly available cloud architecture with zero server management.',
+    techStack: ['Lambda functions', 'DynamoDB', 'S3', 'cloudfront', 'API Gateway'],
+    achievements : [
+    "Reduced server management overhead by 100% by implementing a fully serverless architecture using AWS Lambda and API Gateway",
+    "Improved scalability and availability to 99.9% by leveraging auto-scaling AWS managed services (Lambda, DynamoDB, CloudFront)"], 
+     github: 'https://github.com/SravyaPothuraju/AWS-Serverless-Deployment',
   },
   {
-    title: 'Disaster Recovery Automation',
-    description: 'Automated DR solution with cross-region replication, failover testing, and one-click recovery procedures for critical infrastructure.',
-    techStack: ['AWS', 'Terraform', 'Lambda', 'Route53'],
-    achievements: ['RTO reduced to 15 minutes', 'RPO reduced to 5 minutes'],
-    github: 'https://github.com',
-    demo: null,
+    title: 'Dockerized multi-container IMS application using Docker Compose',
+    description: 'Containerized and orchestrated a MERN Inventory Management application using Docker and Docker Compose, implementing custom networking, volume management, and multi-stage builds to create a production-ready DevOps deployment workflow.',
+    techStack: ['Docker Desktop', 'Docker Compose', 'MongoDB', 'Express', 'React', 'Node.js','networks', 'volumes'],
+    achievements : [
+        "Reduced container deployment complexity by 70% by automating multi-service setup using Docker Compose",
+        "Optimized Docker image size by 40% through multi-stage builds, improving build efficiency and container startup time"],
+    github: 'https://github.com/SravyaPothuraju/docker-compose-mern-stack',
   },
 ];
 
@@ -95,7 +93,7 @@ export const ProjectsSection = () => {
                     >
                       <Github size={18} />
                     </a>
-                    {project.demo && (
+                    {/* {project.demo && (
                       <a
                         href={project.demo}
                         target="_blank"
@@ -104,7 +102,7 @@ export const ProjectsSection = () => {
                       >
                         <ExternalLink size={18} />
                       </a>
-                    )}
+                    )} */}
                   </div>
                 </div>
 
@@ -147,7 +145,7 @@ export const ProjectsSection = () => {
             className="text-center mt-12"
           >
             <Button variant="outline" size="lg" asChild>
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/sravyapothuraju" target="_blank" rel="noopener noreferrer">
                 View All Projects on GitHub
                 <Github className="ml-2 w-4 h-4" />
               </a>

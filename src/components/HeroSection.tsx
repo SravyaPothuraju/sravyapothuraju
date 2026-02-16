@@ -22,9 +22,9 @@ export const HeroSection = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mb-6"
           >
-            <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20">
+            {/* <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20">
               Available for opportunities
-            </span>
+            </span> */}
           </motion.div>
 
           <motion.h1
@@ -34,7 +34,7 @@ export const HeroSection = () => {
             className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6"
           >
             Hi, I'm{' '}
-            <span className="gradient-text">John Doe</span>
+            <span className="gradient-text">Sravya Pothuraju</span>
           </motion.h1>
 
           <motion.h2
@@ -79,7 +79,7 @@ export const HeroSection = () => {
             className="flex gap-4 justify-center"
           >
             <a
-              href="https://github.com"
+              href="https://github.com/SravyaPothuraju"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-secondary hover:bg-primary/20 hover:text-primary transition-all duration-200"
@@ -87,7 +87,7 @@ export const HeroSection = () => {
               <Github size={20} />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/sravya-pothuraju/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-secondary hover:bg-primary/20 hover:text-primary transition-all duration-200"
@@ -99,7 +99,7 @@ export const HeroSection = () => {
       </div>
 
       {/* Scroll Indicator */}
-      <motion.div
+      {/* <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1, duration: 0.5 }}
@@ -112,7 +112,7 @@ export const HeroSection = () => {
         >
           <div className="w-1.5 h-1.5 rounded-full bg-primary" />
         </motion.div>
-      </motion.div>
+      </motion.div> */}
     </section>
   );
 };

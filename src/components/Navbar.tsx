@@ -47,7 +47,7 @@ export const Navbar = () => {
             onClick={(e) => { e.preventDefault(); handleNavClick('#home'); }}
             className="text-xl font-bold gradient-text"
           >
-            {'<DevOps />'}
+            {'Portfolio'}
           </a>
 
           {/* Desktop Navigation */}
@@ -62,13 +62,13 @@ export const Navbar = () => {
                 {item.label}
               </a>
             ))}
-            <Button 
+            {/* <Button 
               variant="default" 
               size="sm"
               onClick={() => handleNavClick('#contact')}
             >
               Hire Me
-            </Button>
+            </Button> */}
           </div>
 
           {/* Mobile Menu Button */}

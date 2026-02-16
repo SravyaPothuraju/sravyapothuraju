@@ -6,26 +6,26 @@ import { GraduationCap, Award, BookOpen } from 'lucide-react';
 const education = [
   {
     degree: 'Master of Science in Computer Science',
-    institution: 'Stanford University',
-    year: '2018 - 2020',
+    institution: 'University Of Central Missouri',
+    year: '2024 - 2026',
     description: 'Specialized in Distributed Systems and Cloud Computing. Research focus on container orchestration and microservices architecture.',
     coursework: ['Distributed Systems', 'Cloud Computing', 'Network Security', 'Machine Learning'],
   },
   {
-    degree: 'Bachelor of Science in Information Technology',
-    institution: 'MIT',
-    year: '2014 - 2018',
+    degree: 'Bachelor of Science in Computer Science',
+    institution: 'SV College Of Engineering',
+    year: '2019 - 2023',
     description: 'Graduated with honors. Strong foundation in software engineering, networking, and system administration.',
     coursework: ['Data Structures', 'Operating Systems', 'Database Management', 'Computer Networks'],
   },
 ];
 
-const certifications = [
-  { name: 'AWS Solutions Architect Professional', issuer: 'Amazon Web Services', year: '2023' },
-  { name: 'Certified Kubernetes Administrator (CKA)', issuer: 'CNCF', year: '2022' },
-  { name: 'HashiCorp Terraform Associate', issuer: 'HashiCorp', year: '2022' },
-  { name: 'Azure DevOps Engineer Expert', issuer: 'Microsoft', year: '2021' },
-];
+// const certifications = [
+//   { name: 'AWS Solutions Architect Professional', issuer: 'Amazon Web Services', year: '2023' },
+//   { name: 'Certified Kubernetes Administrator (CKA)', issuer: 'CNCF', year: '2022' },
+//   { name: 'HashiCorp Terraform Associate', issuer: 'HashiCorp', year: '2022' },
+//   { name: 'Azure DevOps Engineer Expert', issuer: 'Microsoft', year: '2021' },
+// ];
 
 export const EducationSection = () => {
   const ref = useRef(null);
@@ -41,9 +41,9 @@ export const EducationSection = () => {
             transition={{ duration: 0.5 }}
             className="text-center mb-16"
           >
-            <h2 className="section-heading">Education & Certifications</h2>
+            <h2 className="section-heading">Education</h2>
             <p className="section-subheading mx-auto">
-              Academic foundation and professional credentials
+              Academic foundation 
             </p>
           </motion.div>
 
@@ -86,11 +86,11 @@ export const EducationSection = () => {
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.5, delay: 0.4 }}
           >
-            <div className="flex items-center gap-2 mb-6">
+            {/* <div className="flex items-center gap-2 mb-6">
               <Award className="w-5 h-5 text-primary" />
               <h3 className="text-xl font-semibold">Professional Certifications</h3>
-            </div>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            </div> */}
+            {/* <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {certifications.map((cert, index) => (
                 <motion.div
                   key={cert.name}
@@ -107,7 +107,7 @@ export const EducationSection = () => {
                   <p className="text-xs text-muted-foreground">{cert.issuer}</p>
                 </motion.div>
               ))}
-            </div>
+            </div> */}
           </motion.div>
         </div>
       </div>
