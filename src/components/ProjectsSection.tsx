@@ -51,6 +51,15 @@ const projects = [
         "Optimized Docker image size by 40% through multi-stage builds, improving build efficiency and container startup time"],
     github: 'https://github.com/SravyaPothuraju/docker-compose-mern-stack',
   },
+   {
+    title: 'DevOps Deployment with Docker, Jenkins CI/CD, and AWS',
+    description: 'This project demonstrates a professional-grade DevOps workflow for a two-tier web application. The backend is built with Python Flask, and the database uses MySQL, both fully containerized with Docker.',
+    techStack: [ 'Docker Compose', 'python','Jenkins','CI/CD', 'AWS', 'networks', 'volumes'],
+    achievements : [
+        "Reduced container deployment complexity by 70% by automating multi-service setup using Docker ComposeReduced deployment time by 70% by automating the build, test, and deployment process using Jenkins CI/CD and Docker Compose.",
+        "Improved developer productivity by 50% by integrating automated image builds and Docker Hub image pushes directly from Jenkins pipelines."],
+    github: 'https://github.com/SravyaPothuraju/two-tier-devops-deployment',
+  },
 ];
 
 export const ProjectsSection = () => {
