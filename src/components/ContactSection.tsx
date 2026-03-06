@@ -137,7 +137,7 @@ const handleSubmit = async (e) => {
                   Download Resume (PDF)
                 </Button>
               </div> */}
-              <div className="card-glass p-6">
+              {/* <div className="card-glass p-6">
   <h4 className="font-semibold mb-2">Download Resume</h4>
   <p className="text-sm text-muted-foreground mb-4">
     Get a PDF copy of my complete resume with detailed work history.
@@ -154,7 +154,7 @@ const handleSubmit = async (e) => {
       Download Resume (PDF)
     </Button>
   </a>
-</div>
+</div> */}
             </motion.div>
 
             {/* Contact Form
