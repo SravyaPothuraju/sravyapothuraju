@@ -66,10 +66,10 @@ export const HeroSection = () => {
               View Projects
               <ArrowDown size={18} />
             </Button>
-            <Button size="lg" variant="outline" className="gap-2">
+            {/* <Button size="lg" variant="outline" className="gap-2">
               <FileDown size={18} />
               Download Resume
-            </Button>
+            </Button> */}
           </motion.div>
 
           <motion.div
