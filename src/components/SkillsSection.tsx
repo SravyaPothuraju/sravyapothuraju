@@ -17,20 +17,18 @@ const skillCategories = [
     title: 'Cloud Platforms',
     icon: Cloud,
     skills: [
-      { name: 'AWS', level: 95 },
-      { name: 'Azure', level: 85 },
-      { name: 'Google Cloud', level: 80 },
-      { name: 'DigitalOcean', level: 75 },
+      { name: 'AWS', level: 80 },
+      { name: 'Azure', level: 50 },
+  
     ],
   },
   {
     title: 'Containers & Orchestration',
     icon: Container,
     skills: [
-      { name: 'Docker', level: 95 },
-      { name: 'Kubernetes', level: 90 },
+      { name: 'Docker', level: 85 },
+      { name: 'Kubernetes', level: 70 },
       { name: 'Helm', level: 85 },
-      { name: 'Podman', level: 70 },
     ],
   },
   {
@@ -39,7 +37,7 @@ const skillCategories = [
     skills: [
       { name: 'Jenkins', level: 90 },
       { name: 'GitHub Actions', level: 95 },
-      { name: 'GitLab CI', level: 85 },
+      { name: 'GitLab CI', level: 75 },
       { name: 'ArgoCD', level: 80 },
     ],
   },
@@ -50,7 +48,7 @@ const skillCategories = [
       { name: 'Terraform', level: 95 },
       { name: 'Ansible', level: 90 },
       { name: 'CloudFormation', level: 85 },
-      { name: 'Pulumi', level: 75 },
+      { name: 'Pulumi', level: 60 },
     ],
   },
   {
@@ -67,19 +65,18 @@ const skillCategories = [
     title: 'Monitoring & Observability',
     icon: Monitor,
     skills: [
-      { name: 'Prometheus', level: 90 },
-      { name: 'Grafana', level: 95 },
-      { name: 'ELK Stack', level: 85 },
-      { name: 'Datadog', level: 80 },
+      { name: 'Prometheus', level: 80 },
+      { name: 'Grafana', level: 85 },
+      { name: 'ELK Stack', level: 75 },
+      { name: 'Datadog', level: 70 },
     ],
   },
   {
     title: 'Operating Systems',
     icon: Server,
     skills: [
-      { name: 'Linux (Ubuntu/CentOS)', level: 95 },
+      { name: 'Linux (Ubuntu/Amazon Linux)', level: 95 },
       { name: 'Windows Server', level: 75 },
-      { name: 'Alpine', level: 85 },
     ],
   },
   {
@@ -88,7 +85,7 @@ const skillCategories = [
     skills: [
       { name: 'PostgreSQL', level: 85 },
       { name: 'MongoDB', level: 80 },
-      { name: 'Redis', level: 85 },
+      { name: 'Redis', level: 75 },
       { name: 'MySQL', level: 80 },
     ],
   },

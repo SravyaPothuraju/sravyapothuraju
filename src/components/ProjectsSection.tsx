@@ -14,12 +14,7 @@ const projects = [
           "Designed 6-subnet VPC architecture for complete network isolation"],
     github: 'https://github.com/SravyaPothuraju/Three-tier-book-app'
   },
-  {
-    title: 'Automated Infrastructure Pipeline',
-    description: 'Complete CI/CD pipeline for infrastructure provisioning using GitOps principles. Includes automated testing, security scanning, and drift detection.',
-    techStack: ['Terraform', 'GitHub Actions', 'AWS', 'OPA'],
-    achievements: ['Zero-downtime deployments', 'Reduced provisioning time by 60%']
-  },
+
   {
     title: 'Cloud Cost Optimizer',
     description: 'ML-powered tool that analyzes cloud resource usage patterns and provides automated recommendations for cost optimization and right-sizing.',
@@ -27,10 +22,11 @@ const projects = [
     achievements: ['35% average cost reduction', 'Saved $2M+ annually for clients']
   },
   {
-    title: 'Container Security Scanner',
+    title: 'Automating AWS Infrastructure with Terraform',
     description: 'Real-time container image vulnerability scanner integrated with CI/CD pipelines. Provides detailed reports and automated remediation suggestions.',
-    techStack: ['Python', 'Docker', 'Trivy', 'PostgreSQL'],
-    achievements: ['Scans 10K+ images daily', 'Integrated with 50+ pipelines']
+    techStack: ['Terraform', 'AWS', 'Automation', 'vpc', 'security groups', 'load balancer', 'ec2','aws cli'],
+    achievements: ['Reduced infrastructure setup time from 30–45 minutes (manual setup) to 3–5 minutes using Terraform automation.', 'Automated provisioning of 5–10 AWS resources (VPC, subnets, security groups, EC2, etc.), reducing 90% of manual configuration steps.'],
+    github: 'https://github.com/SravyaPothuraju/Terraform-Automation',
    
   },
   {
