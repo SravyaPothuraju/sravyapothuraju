@@ -54,12 +54,16 @@ const experiences = [
 'Created and maintained runbooks and technical documentation, reducing onboarding time for new engineers by 30%',
     ],
     tools: [
-      'Java',
-      'Spring Boot',
+      'AWS',
+      'Azure',
       'Python', 
       'Bash',
       'Linux',
       'PowerShell',
+      'observability',
+      'alerting',
+      'docker',
+      'CI/CD'
 
     ],
   },
