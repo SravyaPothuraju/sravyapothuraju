@@ -1,4 +1,3 @@
-
 import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef } from 'react';
@@ -11,14 +10,13 @@ const experiences = [
     location: 'United States',
     period: 'Jan 2025 - Present',
     // description:
-      // 'Designed, deployed, and operated scalable multi-cloud infrastructure while leading DevOps, DevSecOps, and automation initiatives for production-grade systems.',
+      // 'Designed, deployed, and operated scalable multi-cloud infrastructure while leading DevOps, DevSecOps, and automation initiatives for production-grade systems',
     responsibilities: [
-      •	Designed and developed backend services and APIs, processing 1,500+ concurrent requests with <200ms latency, ensuring reliable and accurate data handling for critical systems.,
-•	Implemented Kubernetes-based auto-scaling and load balancing, improving system availability to 99.9% uptime and handling 2x traffic spikes without performance degradation.,
-•	Designed and maintained cloud-native backend services and RESTful APIs supporting 1,500+ concurrent requests with <200ms latency, ensuring high availability, scalability, and reliability of critical systems.,
-•	Architected and deployed containerized microservices on AWS EKS (Kubernetes), improving system scalability by 3x and enabling auto-scaling, load balancing, and fault tolerance.,
-•	Built and optimized CI/CD pipelines using Jenkins, GitHub Actions, and GitOps practices, reducing release cycle time by 38% and enabling zero-downtime deployments.,
-•	Implemented Infrastructure as Code (IaC) using Terraform, reducing provisioning time by 50% and ensuring repeatable, version-controlled infrastructure.,
+    	'Designed and developed backend services and APIs, processing 1,500+ concurrent requests with <200ms latency, ensuring reliable and accurate data handling for critical systems',
+'Implemented Kubernetes-based auto-scaling and load balancing, improving system availability to 99.9% uptime and handling 2x traffic spikes without performance degradation',
+'Designed and maintained cloud-native backend services and RESTful APIs supporting 1,500+ concurrent requests with <200ms latency, ensuring high availability, scalability, and reliability of critical systems',
+'Architected and deployed containerized microservices on AWS EKS (Kubernetes), improving system scalability by 3x and enabling auto-scaling, load balancing, and fault tolerance','Built and optimized CI/CD pipelines using Jenkins, GitHub Actions, and GitOps practices, reducing release cycle time by 38% and enabling zero-downtime deployments',
+'Implemented Infrastructure as Code (IaC) using Terraform, reducing provisioning time by 50% and ensuring repeatable, version-controlled infrastructure',
 
      ],
     tools: [
@@ -46,14 +44,14 @@ const experiences = [
     location: 'India',
     period: 'Jan 2022 - Jul 2024',
     // description:
-      // 'Focused on automation, cloud monitoring, containerization, and security while supporting distributed cloud-native systems.',
+      // 'Focused on automation, cloud monitoring, containerization, and security while supporting distributed cloud-native systems',
     responsibilities: [
-      •	Contributed to cloud migration initiatives, successfully migrating 5+ applications with zero critical downtime and improving performance by 20%.,
-•	Improved system uptime and reliability by implementing health checks and alerting, reducing unplanned downtime by 28%.,
-•	Enhanced system performance through database optimization, caching strategies, and query tuning, increasing throughput by 10%.,
-•	Monitored systems using logging, metrics, and alerting tools, improving system observability, reliability, and incident response.,
-•	Collaborated with cross-functional teams to support production deployments, incident management, and root cause analysis (RCA) in a 24/7 environment.,
-•	Created and maintained runbooks and technical documentation, reducing onboarding time for new engineers by 30%.,
+      'Contributed to cloud migration initiatives, successfully migrating 5+ applications with zero critical downtime and improving performance by 20%',
+'Improved system uptime and reliability by implementing health checks and alerting, reducing unplanned downtime by 28%',
+'Enhanced system performance through database optimization, caching strategies, and query tuning, increasing throughput by 10%',
+'Monitored systems using logging, metrics, and alerting tools, improving system observability, reliability, and incident response',
+'Collaborated with cross-functional teams to support production deployments, incident management, and root cause analysis (RCA) in a 24/7 environment',
+'Created and maintained runbooks and technical documentation, reducing onboarding time for new engineers by 30%',
     ],
     tools: [
       'Java',
